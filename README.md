@@ -99,7 +99,7 @@ The website features essential tools like an **ID Card Generator**, an **Online 
 
 ## Credits  
 
-Developed with ❤️ by **Humaira Ambreen**  
+Developed with ❤️ by **[Humaira Ambreen](https://humairaambreen.pages.dev/)** · [see the project](https://humairaambreen.pages.dev/projects/kec-id-card-generator/)  
 *Krishna Engineering College*  
 
 Special thanks to:  
